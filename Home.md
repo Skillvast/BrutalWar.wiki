@@ -1,3 +1,4 @@
 Welcome to the BrutalWar wiki!
 
 Brutal War is a war game based on conspiracy theories and real events, making parodies and raising awareness at the same time of what wars cause and of the people who surround them and are capable of it. It all begins in the Second World War. Hitler had direct contact with Walt. Disney, who convinced him to freeze and wake up safe in a future in which his reich is the largest empire in the world, but Stalin and the president of the United States realize this and decide to freeze as well, ending even though that did not stop the war, someone very powerful man who handled a very important command, he commanded the soldiers to fight, these being chenata and shootman who got lost in a snowy desert in the USA and this is how the story of BW begins
+Shootman, at the age of 19, was recruited by the armed forces of the terrorist empire of Al-Qaeda in 1997 and was sent to carry out an attack on the Allies and Germany.
